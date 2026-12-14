@@ -81,7 +81,6 @@ Cada agente tem entradas, saídas obrigatórias com seções definidas, interfac
 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | **Preparado, bloqueado** até o Gate (audita código) | v2 |
 | [dietrichgebert/ponytail](https://github.com/DietrichGebert/ponytail) | **Preparado, bloqueado** (sempre ativo, conflita com Docs-First) | v2 |
 | [affaan-m/ecc](https://github.com/affaan-m/ECC) | **Preparado, seletivo** (perfil mínimo sem hooks); pacote completo descartado por redundância | v2 |
-| [ChrisCompton/omniroute](https://github.com/ChrisCompton/omniroute) | **Descartado** (fork desatualizado; proxy de LLM com riscos de privacidade e reprodutibilidade) | — |
 
 Justificativa completa, regras anticonflito e comandos: [docs/00-governanca/decisao-recursos-externos.md](docs/00-governanca/decisao-recursos-externos.md).
 
