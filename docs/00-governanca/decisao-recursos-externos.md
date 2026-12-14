@@ -33,7 +33,7 @@ Este documento registra **por que** cada recurso externo entra, fica preparado o
 | 4 | [`cloudflare/security-audit-skill`](https://github.com/cloudflare/security-audit-skill) | Auditoria de segurança multifase **sobre código**: revisão por unidade, revisão de diff em CI, baseline, SARIF. Recomenda execução em container. MIT. | **PREPARADO / BLOQUEADO** até o Gate | v2 |
 | 5 | [`dietrichgebert/ponytail`](https://github.com/DietrichGebert/ponytail) | Prompt sempre ativo de minimalismo de código ("a melhor linha é a que não foi escrita"), mais `/ponytail-review`, `/ponytail-audit` e `/ponytail-task-to-pr`. MIT. | **PREPARADO / BLOQUEADO** até o Gate | v2 |
 | 6 | [`affaan-m/ecc`](https://github.com/affaan-m/ECC) | "Sistema operacional de harness": 72 agentes, 328 skills, hooks, memória, regras, AgentShield. MIT. | **PREPARADO, SELETIVO** (perfil `minimal`, sem hooks). Pacote completo **descartado** | v2 |
-| 7 | [`ChrisCompton/omniroute`](https://github.com/ChrisCompton/omniroute) | **Fork** de `cheaper-inference/OmniRoute`, sem push desde 11/04/2026. Gateway proxy de LLM (60+ provedores, fallback, roteamento para modelos gratuitos). | **DESCARTADO** do template | — |
+
 
 ## 3. Justificativas
 
@@ -81,13 +81,6 @@ Melhor encaixe para a fase de entrevista: a skill `grilling` faz entrevista em r
 - **O que aproveitar na v2:** perfil `minimal` **sem hooks**, com componentes que **não** se sobrepõem: `e2e-testing`, `build-fix`, revisores específicos da linguagem escolhida (ex.: `python-reviewer`, `typescript-reviewer`) e o **AgentShield** para auditar a configuração de agentes (`.claude/`, MCP, permissões).
 - **Procedência:** instalar somente pelos canais oficiais listados no README do ECC (pacote npm `ecc-universal`, plugin `ecc@ecc`), com versão fixada.
 
-### 3.7 `omniroute` — DESCARTADO
-- **Procedência (C4):** o link indicado é um **fork** parado desde 11/04/2026; o projeto ativo é `cheaper-inference/OmniRoute`. Regra do template: **nunca instalar ferramentas de forks não mantidos ou re-uploads**.
-- **Mesmo o upstream fica fora do template:**
-  1. É um **proxy** pelo qual passaria todo o tráfego do agente, inclusive as transcrições de entrevistas e documentos confidenciais do cliente. Isso cria um operador de dados adicional (questão de LGPD e de NDA).
-  2. Os "modelos gratuitos" dependem em parte de reaproveitar autenticações de assinaturas/CLIs de terceiros. Cabe verificar os termos de uso de cada provedor, o que é incompatível com um template para uso amplo.
-  3. Rotear entre modelos heterogêneos reduz a **reprodutibilidade** da documentação, que é o objetivo central do método.
-- **Quando reconsiderar:** se o **produto** a ser construído precisar de um gateway de LLM, isso é uma decisão de arquitetura do produto (ADR + análise do InfoSec na v2), não uma ferramenta do template.
 
 ## 4. Regras anticonflito
 
