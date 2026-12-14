@@ -1,0 +1,18 @@
+# CODEOWNERS — descomente e troque pelos usuários/times do SEU projeto.
+# Assim, cada PR pede revisão automática ao dono da área (matriz de revisão cruzada).
+# Usuários inexistentes geram aviso no GitHub, por isso tudo vem comentado.
+#
+# /CLAUDE.md                  @scrum-master-do-projeto
+# /.claude/                   @scrum-master-do-projeto @infosec-do-projeto
+# /docs/00-governanca/        @scrum-master-do-projeto
+# /docs/01-entrevista/        @analista-negocios-do-projeto
+# /docs/02-produto/           @product-owner-do-projeto
+# /docs/03-negocio/           @analista-negocios-do-projeto
+# /GLOSSARY.md                @analista-negocios-do-projeto
+# /docs/04-ux/                @ux-do-projeto
+# /docs/05-ui/                @ui-do-projeto
+# /docs/06-arquitetura/       @fullstack-do-projeto
+# /docs/07-dados/             @dba-do-projeto
+# /docs/08-infra/             @infra-do-projeto
+# /docs/09-seguranca/         @infosec-do-projeto
+# /docs/10-qualidade/         @qa-do-projeto

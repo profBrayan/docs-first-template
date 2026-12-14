@@ -1,0 +1,60 @@
+name: Incerteza (INC)
+description: Registrar uma dúvida que precisa de resposta do cliente ou do time antes de seguir a documentação.
+title: "[INC-nnn] "
+labels: ["incerteza"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Registre também a INC em `docs/01-entrevista/premissas-e-incertezas.md` (fonte oficial). Esta issue serve para acompanhar a resposta.
+        **Não** cole dados pessoais reais.
+  - type: input
+    id: id
+    attributes:
+      label: ID da incerteza
+      placeholder: INC-012
+    validations:
+      required: true
+  - type: textarea
+    id: descricao
+    attributes:
+      label: Pergunta / lacuna
+      description: Uma pergunta só, objetiva.
+    validations:
+      required: true
+  - type: dropdown
+    id: severidade
+    attributes:
+      label: Severidade
+      description: Critério em docs/00-governanca/fluxo-docs-first.md §6
+      options:
+        - bloqueante
+        - alta
+        - baixa
+    validations:
+      required: true
+  - type: input
+    id: afeta
+    attributes:
+      label: Itens afetados
+      placeholder: RN-004, RF-012, DOC-DB-02
+    validations:
+      required: true
+  - type: input
+    id: quem
+    attributes:
+      label: Quem pode responder
+      placeholder: Gerente financeiro do cliente
+  - type: dropdown
+    id: canal
+    attributes:
+      label: Canal
+      options:
+        - Próxima sessão de entrevista
+        - Questionário assíncrono (/to-questionnaire)
+        - Pergunta interna ao time
+  - type: textarea
+    id: premissa
+    attributes:
+      label: Premissa provisória (opcional)
+      description: Se o time seguir com uma suposição até a resposta, descreva-a (vira PRM-nnn).

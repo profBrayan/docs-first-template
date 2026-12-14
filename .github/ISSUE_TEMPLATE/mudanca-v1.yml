@@ -1,0 +1,43 @@
+name: Mudança em documento aprovado (change request)
+description: Alterar algo que já foi aprovado no Gate v1 (tag docs-v1.0).
+title: "[Mudança] "
+labels: ["mudanca-v1"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use só **depois do Gate**. Antes dele, mudanças seguem o fluxo normal de revisão dos documentos.
+  - type: input
+    id: solicitante
+    attributes:
+      label: Solicitante e papel
+      placeholder: "Cliente: diretora de operações"
+    validations:
+      required: true
+  - type: textarea
+    id: mudanca
+    attributes:
+      label: O que muda
+      description: Situação atual (com IDs) e situação desejada.
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Motivo
+    validations:
+      required: true
+  - type: textarea
+    id: impacto
+    attributes:
+      label: Impacto (preenchido pelo PO)
+      description: Documentos e IDs afetados, esforço, prazo, custo, risco. Inclua ADRs que precisam ser substituídos.
+  - type: dropdown
+    id: decisao
+    attributes:
+      label: Decisão
+      options:
+        - Em análise
+        - Aprovada
+        - Aprovada para versão futura
+        - Rejeitada

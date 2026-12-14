@@ -1,0 +1,43 @@
+name: Melhoria do template
+description: Sugerir uma melhoria no próprio Docs-First Template (use no repositório do template, não em projetos de cliente).
+title: "[Template] "
+labels: ["melhoria-template"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Leia o [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md) antes. Não inclua informações de clientes reais.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options:
+        - Roteiro de entrevista
+        - Agente (definição, saídas, checklist)
+        - Modelo de documento
+        - Fluxo / Gate / DoR / DoD
+        - Skills e recursos externos
+        - README / documentação
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema observado
+      description: O que aconteceu num projeto real (anonimizado) que motivou a sugestão?
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta
+    validations:
+      required: true
+  - type: dropdown
+    id: impacto
+    attributes:
+      label: Impacto em projetos já iniciados
+      options:
+        - Nenhum (PATCH)
+        - Compatível (MINOR)
+        - Exige migração (MAJOR)
